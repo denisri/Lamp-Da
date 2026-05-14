@@ -43,7 +43,8 @@ using NudzModes = modes::GroupFor<modes::custom::nudz::NudzHeinekenMode,
                                   modes::custom::nudz::NudzViolonsaoulsMode,
                                   modes::custom::nudz::NudzBeerGlassMode,
                                   modes::custom::nudz::NudzLadderWellMode,
-                                  modes::custom::nudz::NudzPomponMode>;
+                                  modes::custom::nudz::NudzPomponMode,
+                                  modes::custom::nudz::NudzFDCMapMode>;
 }
 
 using ManagerTy = modes::ManagerForHiddenGroups<
